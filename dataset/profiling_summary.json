@@ -1,0 +1,1463 @@
+{
+  "total_rows": 1549537,
+  "total_cols": 99,
+  "headers_identical_across_years": true,
+  "global_exact_duplicates": 1878,
+  "file_stats": [
+    {
+      "year": 2018,
+      "file": "utah_hmda_data_2018.csv",
+      "size_bytes": 83916948,
+      "rows": 217389,
+      "cols": 99,
+      "exact_duplicates": 211,
+      "distinct_lei": 571,
+      "distinct_counties": 39,
+      "state_codes": {
+        "UT": 217389
+      }
+    },
+    {
+      "year": 2019,
+      "file": "utah_hmda_data_2019.csv",
+      "size_bytes": 109093034,
+      "rows": 281587,
+      "cols": 99,
+      "exact_duplicates": 332,
+      "distinct_lei": 608,
+      "distinct_counties": 46,
+      "state_codes": {
+        "UT": 281587
+      }
+    },
+    {
+      "year": 2020,
+      "file": "utah_hmda_data_2020.csv",
+      "size_bytes": 167946783,
+      "rows": 431410,
+      "cols": 99,
+      "exact_duplicates": 624,
+      "distinct_lei": 662,
+      "distinct_counties": 29,
+      "state_codes": {
+        "UT": 431410
+      }
+    },
+    {
+      "year": 2021,
+      "file": "utah_hmda_data_2021.csv",
+      "size_bytes": 152276769,
+      "rows": 392361,
+      "cols": 99,
+      "exact_duplicates": 457,
+      "distinct_lei": 656,
+      "distinct_counties": 29,
+      "state_codes": {
+        "UT": 392361
+      }
+    },
+    {
+      "year": 2022,
+      "file": "utah_hmda_data_2022.csv",
+      "size_bytes": 84858166,
+      "rows": 226790,
+      "cols": 99,
+      "exact_duplicates": 254,
+      "distinct_lei": 645,
+      "distinct_counties": 29,
+      "state_codes": {
+        "UT": 226790
+      }
+    }
+  ],
+  "column_profile": {
+    "activity_year": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 5
+    },
+    "lei": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 1067
+    },
+    "derived_msa-md": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 27
+    },
+    "state_code": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 1
+    },
+    "county_code": {
+      "null_count": 10380,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 10380,
+      "effective_missing_pct": 0.6699,
+      "nunique_raw": 55
+    },
+    "census_tract": {
+      "null_count": 12616,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 12616,
+      "effective_missing_pct": 0.8142,
+      "nunique_raw": 847
+    },
+    "conforming_loan_limit": {
+      "null_count": 1758,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1758,
+      "effective_missing_pct": 0.1135,
+      "nunique_raw": 3
+    },
+    "derived_loan_product_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 8
+    },
+    "derived_dwelling_category": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "derived_ethnicity": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 5
+    },
+    "derived_race": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 9
+    },
+    "derived_sex": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "action_taken": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 8
+    },
+    "purchaser_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 11
+    },
+    "preapproval": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 2
+    },
+    "loan_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "loan_purpose": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 6
+    },
+    "lien_status": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 2
+    },
+    "reverse_mortgage": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "open-end_line_of_credit": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "business_or_commercial_purpose": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "loan_amount": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 1038
+    },
+    "loan_to_value_ratio": {
+      "null_count": 472217,
+      "na_string_count": 0,
+      "exempt_count": 5588,
+      "effective_missing_count": 477805,
+      "effective_missing_pct": 30.8353,
+      "nunique_raw": 88468
+    },
+    "interest_rate": {
+      "null_count": 413906,
+      "na_string_count": 0,
+      "exempt_count": 5284,
+      "effective_missing_count": 419190,
+      "effective_missing_pct": 27.0526,
+      "nunique_raw": 4847
+    },
+    "rate_spread": {
+      "null_count": 659304,
+      "na_string_count": 0,
+      "exempt_count": 5270,
+      "effective_missing_count": 664574,
+      "effective_missing_pct": 42.8886,
+      "nunique_raw": 26412
+    },
+    "hoepa_status": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "total_loan_costs": {
+      "null_count": 658134,
+      "na_string_count": 0,
+      "exempt_count": 5270,
+      "effective_missing_count": 663404,
+      "effective_missing_pct": 42.813,
+      "nunique_raw": 360422
+    },
+    "total_points_and_fees": {
+      "null_count": 1533514,
+      "na_string_count": 0,
+      "exempt_count": 5270,
+      "effective_missing_count": 1538784,
+      "effective_missing_pct": 99.3061,
+      "nunique_raw": 5001
+    },
+    "origination_charges": {
+      "null_count": 644609,
+      "na_string_count": 0,
+      "exempt_count": 5281,
+      "effective_missing_count": 649890,
+      "effective_missing_pct": 41.9409,
+      "nunique_raw": 228487
+    },
+    "discount_points": {
+      "null_count": 1176641,
+      "na_string_count": 0,
+      "exempt_count": 5281,
+      "effective_missing_count": 1181922,
+      "effective_missing_pct": 76.2758,
+      "nunique_raw": 166614
+    },
+    "lender_credits": {
+      "null_count": 1210960,
+      "na_string_count": 0,
+      "exempt_count": 5280,
+      "effective_missing_count": 1216240,
+      "effective_missing_pct": 78.4905,
+      "nunique_raw": 115774
+    },
+    "loan_term": {
+      "null_count": 22030,
+      "na_string_count": 0,
+      "exempt_count": 5282,
+      "effective_missing_count": 27312,
+      "effective_missing_pct": 1.7626,
+      "nunique_raw": 522
+    },
+    "prepayment_penalty_term": {
+      "null_count": 1519106,
+      "na_string_count": 0,
+      "exempt_count": 5270,
+      "effective_missing_count": 1524376,
+      "effective_missing_pct": 98.3762,
+      "nunique_raw": 15
+    },
+    "intro_rate_period": {
+      "null_count": 1330922,
+      "na_string_count": 0,
+      "exempt_count": 5271,
+      "effective_missing_count": 1336193,
+      "effective_missing_pct": 86.2318,
+      "nunique_raw": 102
+    },
+    "negative_amortization": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "interest_only_payment": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "balloon_payment": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "other_nonamortizing_features": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "property_value": {
+      "null_count": 286732,
+      "na_string_count": 0,
+      "exempt_count": 5282,
+      "effective_missing_count": 292014,
+      "effective_missing_pct": 18.8452,
+      "nunique_raw": 1250
+    },
+    "construction_method": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 2
+    },
+    "occupancy_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "manufactured_home_secured_property_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "manufactured_home_land_property_interest": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 6
+    },
+    "total_units": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 9
+    },
+    "multifamily_affordable_units": {
+      "null_count": 1542977,
+      "na_string_count": 0,
+      "exempt_count": 5278,
+      "effective_missing_count": 1548255,
+      "effective_missing_pct": 99.9173,
+      "nunique_raw": 42
+    },
+    "income": {
+      "null_count": 166825,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 166825,
+      "effective_missing_pct": 10.7661,
+      "nunique_raw": 4371
+    },
+    "debt_to_income_ratio": {
+      "null_count": 476650,
+      "na_string_count": 0,
+      "exempt_count": 5586,
+      "effective_missing_count": 482236,
+      "effective_missing_pct": 31.1213,
+      "nunique_raw": 20
+    },
+    "applicant_credit_score_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 11
+    },
+    "co-applicant_credit_score_type": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 12
+    },
+    "applicant_ethnicity-1": {
+      "null_count": 340,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 340,
+      "effective_missing_pct": 0.0219,
+      "nunique_raw": 8
+    },
+    "applicant_ethnicity-2": {
+      "null_count": 1483052,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1483052,
+      "effective_missing_pct": 95.7094,
+      "nunique_raw": 6
+    },
+    "applicant_ethnicity-3": {
+      "null_count": 1548616,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1548616,
+      "effective_missing_pct": 99.9406,
+      "nunique_raw": 6
+    },
+    "applicant_ethnicity-4": {
+      "null_count": 1549512,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549512,
+      "effective_missing_pct": 99.9984,
+      "nunique_raw": 4
+    },
+    "applicant_ethnicity-5": {
+      "null_count": 1549532,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549532,
+      "effective_missing_pct": 99.9997,
+      "nunique_raw": 2
+    },
+    "co-applicant_ethnicity-1": {
+      "null_count": 129,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 129,
+      "effective_missing_pct": 0.0083,
+      "nunique_raw": 9
+    },
+    "co-applicant_ethnicity-2": {
+      "null_count": 1522566,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1522566,
+      "effective_missing_pct": 98.2594,
+      "nunique_raw": 6
+    },
+    "co-applicant_ethnicity-3": {
+      "null_count": 1549142,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549142,
+      "effective_missing_pct": 99.9745,
+      "nunique_raw": 6
+    },
+    "co-applicant_ethnicity-4": {
+      "null_count": 1549530,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549530,
+      "effective_missing_pct": 99.9995,
+      "nunique_raw": 2
+    },
+    "co-applicant_ethnicity-5": {
+      "null_count": 1549536,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549536,
+      "effective_missing_pct": 99.9999,
+      "nunique_raw": 1
+    },
+    "applicant_ethnicity_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "co-applicant_ethnicity_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "applicant_race-1": {
+      "null_count": 156,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 156,
+      "effective_missing_pct": 0.0101,
+      "nunique_raw": 18
+    },
+    "applicant_race-2": {
+      "null_count": 1510407,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1510407,
+      "effective_missing_pct": 97.4747,
+      "nunique_raw": 16
+    },
+    "applicant_race-3": {
+      "null_count": 1544089,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1544089,
+      "effective_missing_pct": 99.6484,
+      "nunique_raw": 15
+    },
+    "applicant_race-4": {
+      "null_count": 1548737,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1548737,
+      "effective_missing_pct": 99.9484,
+      "nunique_raw": 14
+    },
+    "applicant_race-5": {
+      "null_count": 1549218,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549218,
+      "effective_missing_pct": 99.9794,
+      "nunique_raw": 14
+    },
+    "co-applicant_race-1": {
+      "null_count": 69,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 69,
+      "effective_missing_pct": 0.0045,
+      "nunique_raw": 19
+    },
+    "co-applicant_race-2": {
+      "null_count": 1533256,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1533256,
+      "effective_missing_pct": 98.9493,
+      "nunique_raw": 16
+    },
+    "co-applicant_race-3": {
+      "null_count": 1547393,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1547393,
+      "effective_missing_pct": 99.8616,
+      "nunique_raw": 15
+    },
+    "co-applicant_race-4": {
+      "null_count": 1549165,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549165,
+      "effective_missing_pct": 99.976,
+      "nunique_raw": 14
+    },
+    "co-applicant_race-5": {
+      "null_count": 1549396,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1549396,
+      "effective_missing_pct": 99.9909,
+      "nunique_raw": 11
+    },
+    "applicant_race_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "co-applicant_race_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "applicant_sex": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 5
+    },
+    "co-applicant_sex": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 6
+    },
+    "applicant_sex_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 3
+    },
+    "co-applicant_sex_observed": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "applicant_age": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 9
+    },
+    "co-applicant_age": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 9
+    },
+    "applicant_age_above_62": {
+      "null_count": 119274,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 119274,
+      "effective_missing_pct": 7.6974,
+      "nunique_raw": 2
+    },
+    "co-applicant_age_above_62": {
+      "null_count": 852640,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 852640,
+      "effective_missing_pct": 55.0255,
+      "nunique_raw": 2
+    },
+    "submission_of_application": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "initially_payable_to_institution": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 4
+    },
+    "aus-1": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 8
+    },
+    "aus-2": {
+      "null_count": 1460181,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1460181,
+      "effective_missing_pct": 94.2334,
+      "nunique_raw": 6
+    },
+    "aus-3": {
+      "null_count": 1532946,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1532946,
+      "effective_missing_pct": 98.9293,
+      "nunique_raw": 5
+    },
+    "aus-4": {
+      "null_count": 1543038,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1543038,
+      "effective_missing_pct": 99.5806,
+      "nunique_raw": 5
+    },
+    "aus-5": {
+      "null_count": 1544391,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1544391,
+      "effective_missing_pct": 99.6679,
+      "nunique_raw": 5
+    },
+    "denial_reason-1": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 11
+    },
+    "denial_reason-2": {
+      "null_count": 1512848,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1512848,
+      "effective_missing_pct": 97.6323,
+      "nunique_raw": 9
+    },
+    "denial_reason-3": {
+      "null_count": 1543474,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1543474,
+      "effective_missing_pct": 99.6087,
+      "nunique_raw": 9
+    },
+    "denial_reason-4": {
+      "null_count": 1548972,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 1548972,
+      "effective_missing_pct": 99.9635,
+      "nunique_raw": 9
+    },
+    "tract_population": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 1199
+    },
+    "tract_minority_population_percent": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 1658
+    },
+    "ffiec_msa_md_median_family_income": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 52
+    },
+    "tract_to_msa_income_percentage": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 179
+    },
+    "tract_owner_occupied_units": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 936
+    },
+    "tract_one_to_four_family_homes": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 964
+    },
+    "tract_median_age_of_housing_units": {
+      "null_count": 0,
+      "na_string_count": 0,
+      "exempt_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "nunique_raw": 73
+    }
+  },
+  "numeric_stats": {
+    "loan_amount": {
+      "valid_count": 1549537,
+      "valid_pct": 100.0,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 309429.2844,
+      "std": 19161711.8955,
+      "min": 5000.0,
+      "p01": 15000.0,
+      "p05": 35000.0,
+      "p25": 165000.0,
+      "median": 255000.0,
+      "p75": 355000.0,
+      "p95": 575000.0,
+      "p99": 1055000.0,
+      "max": 23800065000.0,
+      "iqr_outlier_count": 54021,
+      "iqr_outlier_pct": 3.49
+    },
+    "loan_to_value_ratio": {
+      "valid_count": 1071732,
+      "valid_pct": 69.16,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 110.3673,
+      "std": 37677.1931,
+      "min": 0.006,
+      "p01": 14.0,
+      "p05": 33.33,
+      "p25": 60.0658,
+      "median": 76.075,
+      "p75": 88.49,
+      "p95": 100.0,
+      "p99": 102.391,
+      "max": 39000000.0,
+      "iqr_outlier_count": 16570,
+      "iqr_outlier_pct": 1.55
+    },
+    "interest_rate": {
+      "valid_count": 1130347,
+      "valid_pct": 72.95,
+      "non_positive_count": 273,
+      "negative_count": 0,
+      "mean": 3.9674,
+      "std": 25.7728,
+      "min": 0.0,
+      "p01": 1.99,
+      "p05": 2.343,
+      "p25": 2.99,
+      "median": 3.5,
+      "p75": 4.56,
+      "p95": 6.24,
+      "p99": 8.25,
+      "max": 20625.0,
+      "iqr_outlier_count": 33920,
+      "iqr_outlier_pct": 3.0
+    },
+    "rate_spread": {
+      "valid_count": 884963,
+      "valid_pct": 57.11,
+      "non_positive_count": 236811,
+      "negative_count": 235749,
+      "mean": 0.4671,
+      "std": 1.5521,
+      "min": -10.0,
+      "p01": -1.943,
+      "p05": -0.568,
+      "p25": -0.02,
+      "median": 0.275,
+      "p75": 0.727,
+      "p95": 2.173,
+      "p99": 4.2394,
+      "max": 350.0,
+      "iqr_outlier_count": 75618,
+      "iqr_outlier_pct": 8.54
+    },
+    "total_loan_costs": {
+      "valid_count": 886133,
+      "valid_pct": 57.19,
+      "non_positive_count": 43156,
+      "negative_count": 0,
+      "mean": 5198.6739,
+      "std": 8808.7481,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 55.512,
+      "p25": 2847.79,
+      "median": 4083.78,
+      "p75": 6634.0,
+      "p95": 12344.25,
+      "p99": 18675.01,
+      "max": 2985368.0,
+      "iqr_outlier_count": 44696,
+      "iqr_outlier_pct": 5.04
+    },
+    "total_points_and_fees": {
+      "valid_count": 10753,
+      "valid_pct": 0.69,
+      "non_positive_count": 1322,
+      "negative_count": 0,
+      "mean": 2953.1272,
+      "std": 3609.5493,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "p25": 185.0,
+      "median": 1441.9,
+      "p75": 4962.5,
+      "p95": 9540.58,
+      "p99": 14019.28,
+      "max": 63584.77,
+      "iqr_outlier_count": 212,
+      "iqr_outlier_pct": 1.97
+    },
+    "origination_charges": {
+      "valid_count": 899647,
+      "valid_pct": 58.06,
+      "non_positive_count": 117629,
+      "negative_count": 0,
+      "mean": 2567.9216,
+      "std": 2766.9274,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "p25": 1050.0,
+      "median": 1795.0,
+      "p75": 3536.4,
+      "p95": 7260.25,
+      "p99": 12074.7608,
+      "max": 448181.0,
+      "iqr_outlier_count": 44869,
+      "iqr_outlier_pct": 4.99
+    },
+    "discount_points": {
+      "valid_count": 367615,
+      "valid_pct": 23.72,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 2466.1612,
+      "std": 3505.3118,
+      "min": 0.005,
+      "p01": 28.4014,
+      "p05": 179.337,
+      "p25": 713.0,
+      "median": 1658.48,
+      "p75": 3253.16,
+      "p95": 7334.145,
+      "p99": 12720.0,
+      "max": 971366.0,
+      "iqr_outlier_count": 20253,
+      "iqr_outlier_pct": 5.51
+    },
+    "lender_credits": {
+      "valid_count": 333297,
+      "valid_pct": 21.51,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 1360.837,
+      "std": 4143.6674,
+      "min": 0.01,
+      "p01": 1.0,
+      "p05": 8.0,
+      "p25": 105.5,
+      "median": 614.6,
+      "p75": 1933.22,
+      "p95": 4847.714,
+      "p99": 7653.09,
+      "max": 993066.0,
+      "iqr_outlier_count": 18258,
+      "iqr_outlier_pct": 5.48
+    },
+    "loan_term": {
+      "valid_count": 1522225,
+      "valid_pct": 98.24,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 313.558,
+      "std": 86.2988,
+      "min": 1.0,
+      "p01": 60.0,
+      "p05": 120.0,
+      "p25": 289.0,
+      "median": 360.0,
+      "p75": 360.0,
+      "p95": 360.0,
+      "p99": 361.0,
+      "max": 999.0,
+      "iqr_outlier_count": 244588,
+      "iqr_outlier_pct": 16.07
+    },
+    "property_value": {
+      "valid_count": 1257523,
+      "valid_pct": 81.15,
+      "non_positive_count": 0,
+      "negative_count": 0,
+      "mean": 488915.992,
+      "std": 1193013.6594,
+      "min": 5000.0,
+      "p01": 125000.0,
+      "p05": 195000.0,
+      "p25": 305000.0,
+      "median": 395000.0,
+      "p75": 535000.0,
+      "p95": 915000.0,
+      "p99": 1875000.0,
+      "max": 408315000.0,
+      "iqr_outlier_count": 72164,
+      "iqr_outlier_pct": 5.74
+    },
+    "income": {
+      "valid_count": 1382712,
+      "valid_pct": 89.23,
+      "non_positive_count": 13719,
+      "negative_count": 816,
+      "mean": 199.881,
+      "std": 4348.3219,
+      "min": -24190.0,
+      "p01": 1.0,
+      "p05": 34.0,
+      "p25": 60.0,
+      "median": 86.0,
+      "p75": 129.0,
+      "p95": 275.0,
+      "p99": 663.0,
+      "max": 2190556.0,
+      "iqr_outlier_count": 97570,
+      "iqr_outlier_pct": 7.06
+    },
+    "tract_population": {
+      "valid_count": 1549537,
+      "valid_pct": 100.0,
+      "non_positive_count": 12659,
+      "negative_count": 0,
+      "mean": 6392.5649,
+      "std": 3518.0369,
+      "min": 0.0,
+      "p01": 1293.0,
+      "p05": 2628.0,
+      "p25": 4248.0,
+      "median": 5659.0,
+      "p75": 7500.0,
+      "p95": 12611.0,
+      "p99": 23815.0,
+      "max": 23815.0,
+      "iqr_outlier_count": 78639,
+      "iqr_outlier_pct": 5.07
+    },
+    "tract_minority_population_percent": {
+      "valid_count": 1549537,
+      "valid_pct": 100.0,
+      "non_positive_count": 12732,
+      "negative_count": 0,
+      "mean": 18.5726,
+      "std": 12.827,
+      "min": 0.0,
+      "p01": 2.35,
+      "p05": 5.45,
+      "p25": 10.08,
+      "median": 14.96,
+      "p75": 22.32,
+      "p95": 45.85,
+      "p99": 64.95,
+      "max": 99.05,
+      "iqr_outlier_count": 119786,
+      "iqr_outlier_pct": 7.73
+    },
+    "ffiec_msa_md_median_family_income": {
+      "valid_count": 1549537,
+      "valid_pct": 100.0,
+      "non_positive_count": 9943,
+      "negative_count": 0,
+      "mean": 83255.7743,
+      "std": 10931.1898,
+      "min": 0.0,
+      "p01": 64600.0,
+      "p05": 68800.0,
+      "p25": 79600.0,
+      "median": 83200.0,
+      "p75": 89400.0,
+      "p95": 102200.0,
+      "p99": 102200.0,
+      "max": 123400.0,
+      "iqr_outlier_count": 30158,
+      "iqr_outlier_pct": 1.95
+    },
+    "tract_to_msa_income_percentage": {
+      "valid_count": 1549537,
+      "valid_pct": 100.0,
+      "non_positive_count": 15209,
+      "negative_count": 0,
+      "mean": 108.0764,
+      "std": 31.9442,
+      "min": 0.0,
+      "p01": 26.0,
+      "p05": 61.0,
+      "p25": 88.0,
+      "median": 107.0,
+      "p75": 126.0,
+      "p95": 161.0,
+      "p99": 205.0,
+      "max": 278.0,
+      "iqr_outlier_count": 45675,
+      "iqr_outlier_pct": 2.95
+    }
+  },
+  "categorical_stats": {
+    "state_code": {
+      "UT": 1549537
+    },
+    "conforming_loan_limit": {
+      "C": 1487340,
+      "NC": 60024,
+      "<NULL>": 1758,
+      "U": 415
+    },
+    "derived_loan_product_type": {
+      "Conventional:First Lien": 1034409,
+      "Conventional:Subordinate Lien": 243707,
+      "FHA:First Lien": 163273,
+      "VA:First Lien": 93327,
+      "FSA/RHS:First Lien": 14560,
+      "FHA:Subordinate Lien": 242,
+      "FSA/RHS:Subordinate Lien": 11,
+      "VA:Subordinate Lien": 8
+    },
+    "derived_dwelling_category": {
+      "Single Family (1-4 Units):Site-Built": 1524158,
+      "Single Family (1-4 Units):Manufactured": 23621,
+      "Multifamily:Site-Built": 1710,
+      "Multifamily:Manufactured": 48
+    },
+    "action_taken": {
+      "1": 933562,
+      "4": 190024,
+      "6": 165491,
+      "3": 157166,
+      "5": 65599,
+      "2": 36303,
+      "8": 1036,
+      "7": 356
+    },
+    "loan_type": {
+      "1": 1278116,
+      "2": 163515,
+      "3": 93335,
+      "4": 14571
+    },
+    "loan_purpose": {
+      "1": 535739,
+      "31": 483475,
+      "32": 320942,
+      "2": 109488,
+      "4": 91207,
+      "5": 8686
+    },
+    "lien_status": {
+      "1": 1305569,
+      "2": 243968
+    },
+    "reverse_mortgage": {
+      "2": 1530145,
+      "1": 13763,
+      "1111": 5629
+    },
+    "open-end_line_of_credit": {
+      "2": 1332090,
+      "1": 211828,
+      "1111": 5619
+    },
+    "business_or_commercial_purpose": {
+      "2": 1498473,
+      "1": 45432,
+      "1111": 5632
+    },
+    "occupancy_type": {
+      "1": 1422842,
+      "3": 89429,
+      "2": 37266
+    },
+    "hoepa_status": {
+      "2": 991363,
+      "3": 557863,
+      "1": 311
+    },
+    "debt_to_income_ratio": {
+      "<NULL>": 476650,
+      "20%-<30%": 205486,
+      "30%-<36%": 179126,
+      "<20%": 95660,
+      "50%-60%": 67564,
+      "44": 43769,
+      "42": 41667,
+      ">60%": 41392,
+      "43": 38511,
+      "41": 38347,
+      "40": 37377,
+      "39": 37261,
+      "38": 35515,
+      "37": 34436,
+      "36": 33723,
+      "45": 30005,
+      "49": 29458,
+      "46": 27019,
+      "48": 25507,
+      "47": 25478,
+      "Exempt": 5586
+    },
+    "applicant_age": {
+      "35-44": 418105,
+      "25-34": 338502,
+      "45-54": 288766,
+      "55-64": 189818,
+      "8888": 119268,
+      "65-74": 103250,
+      "<25": 55537,
+      ">74": 36285,
+      "9999": 6
+    },
+    "denial_reason-1": {
+      "10": 1385359,
+      "1": 47074,
+      "3": 34243,
+      "4": 25228,
+      "9": 17102,
+      "7": 16734,
+      "6": 11244,
+      "1111": 6997,
+      "5": 3277,
+      "2": 2248,
+      "8": 31
+    },
+    "derived_race": {
+      "White": 1173283,
+      "Race Not Available": 287854,
+      "Asian": 34058,
+      "Joint": 27639,
+      "Native Hawaiian or Other Pacific Islander": 9741,
+      "Black or African American": 8933,
+      "American Indian or Alaska Native": 6553,
+      "2 or more minority races": 1320,
+      "Free Form Text Only": 156
+    },
+    "derived_ethnicity": {
+      "Not Hispanic or Latino": 1105527,
+      "Ethnicity Not Available": 288798,
+      "Hispanic or Latino": 115573,
+      "Joint": 39299,
+      "Free Form Text Only": 340
+    },
+    "derived_sex": {
+      "Joint": 612821,
+      "Male": 502611,
+      "Female": 222766,
+      "Sex Not Available": 211339
+    },
+    "county_code": {
+      "49035": 526485,
+      "49049": 313668,
+      "49011": 179617,
+      "49057": 140102,
+      "49053": 102611,
+      "49045": 47608,
+      "49005": 47489,
+      "49043": 30548,
+      "49003": 25629,
+      "49021": 25484,
+      "49051": 20812,
+      "49047": 12693,
+      "<NULL>": 10380,
+      "49039": 9302,
+      "49041": 7822,
+      "49013": 6567,
+      "49029": 6219,
+      "49007": 5981,
+      "49025": 5305,
+      "49023": 4736,
+      "49027": 3776,
+      "49019": 3546,
+      "49037": 2593,
+      "49001": 2384,
+      "49033": 2295,
+      "49015": 2255,
+      "49017": 1891,
+      "49055": 827,
+      "49031": 460,
+      "49009": 423,
+      "39141": 3,
+      "16001": 2,
+      "32003": 1,
+      "48381": 1,
+      "51059": 1
+    }
+  },
+  "year_x_action_taken": {
+    "1": {
+      "2018": 120693,
+      "2019": 162438,
+      "2020": 270899,
+      "2021": 246921,
+      "2022": 132611
+    },
+    "2": {
+      "2018": 5179,
+      "2019": 6359,
+      "2020": 10294,
+      "2021": 8519,
+      "2022": 5952
+    },
+    "3": {
+      "2018": 27229,
+      "2019": 29933,
+      "2020": 36660,
+      "2021": 34285,
+      "2022": 29059
+    },
+    "4": {
+      "2018": 25957,
+      "2019": 34554,
+      "2020": 53533,
+      "2021": 45636,
+      "2022": 30344
+    },
+    "5": {
+      "2018": 7575,
+      "2019": 10774,
+      "2020": 19086,
+      "2021": 18561,
+      "2022": 9603
+    },
+    "6": {
+      "2018": 30567,
+      "2019": 37342,
+      "2020": 40784,
+      "2021": 38035,
+      "2022": 18763
+    },
+    "7": {
+      "2018": 48,
+      "2019": 49,
+      "2020": 68,
+      "2021": 73,
+      "2022": 118
+    },
+    "8": {
+      "2018": 141,
+      "2019": 138,
+      "2020": 86,
+      "2021": 331,
+      "2022": 340
+    }
+  },
+  "year_x_loan_purpose": {
+    "1": {
+      "2018": 109527,
+      "2019": 109492,
+      "2020": 115004,
+      "2021": 110787,
+      "2022": 90929
+    },
+    "2": {
+      "2018": 17699,
+      "2019": 17877,
+      "2020": 17984,
+      "2021": 25231,
+      "2022": 30697
+    },
+    "31": {
+      "2018": 32627,
+      "2019": 77071,
+      "2020": 197933,
+      "2021": 139996,
+      "2022": 35848
+    },
+    "32": {
+      "2018": 36689,
+      "2019": 56851,
+      "2020": 82762,
+      "2021": 98396,
+      "2022": 46244
+    },
+    "4": {
+      "2018": 18177,
+      "2019": 17748,
+      "2020": 15196,
+      "2021": 17333,
+      "2022": 22753
+    },
+    "5": {
+      "2018": 2670,
+      "2019": 2548,
+      "2020": 2531,
+      "2021": 618,
+      "2022": 319
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "raw_rows": 1549537,
+  "exact_duplicates_removed": 1878,
+  "cleaned_rows": 1547659,
+  "cleaned_cols": 83,
+  "parquet_size_mb": 88.48,
+  "cleaning_interventions": {
+    "exact_duplicates_removed": 1878,
+    "missing_county_code_rows": 10339,
+    "non_utah_county_code_rows": 29,
+    "extreme_loan_amount_outliers_nulled": {
+      "over_500m": 2,
+      "single_family_over_20m": 23,
+      "total_flagged": 23
+    },
+    "invalid_interest_rate_nulled": 343,
+    "invalid_rate_spread_nulled": 26,
+    "invalid_ltv_nulled": 255,
+    "invalid_property_value_nulled": 0,
+    "non_positive_income_nulled": 13677,
+    "extreme_income_over_50m_nulled": 967,
+    "invalid_loan_term_nulled": 72
+  },
+  "before_after_comparison": {
+    "interest_rate": {
+      "raw_valid": 1129696,
+      "raw_mean": 3.9667,
+      "raw_max": 20625.0,
+      "clean_valid": 1129353,
+      "clean_mean": 3.8683,
+      "clean_median": 3.5,
+      "clean_max": 17.5
+    },
+    "loan_to_value_ratio": {
+      "raw_valid": 1071181,
+      "raw_mean": 110.3865,
+      "raw_max": 39000000.0,
+      "clean_valid": 1070926,
+      "clean_mean": 72.8109,
+      "clean_median": 76.07,
+      "clean_max": 200.0
+    },
+    "loan_amount": {
+      "raw_valid": 1547659,
+      "raw_mean": 309429.85,
+      "raw_max": 23800065000.0,
+      "clean_valid": 1547636,
+      "clean_mean": 291673.37,
+      "clean_median": 255000.0,
+      "clean_max": 140875000.0
+    },
+    "income_k": {
+      "raw_valid": 1381290,
+      "raw_mean": 199.28,
+      "raw_min": -24190.0,
+      "raw_max": 2190556.0,
+      "clean_valid": 1366646,
+      "clean_mean": 123.39,
+      "clean_median": 87.0,
+      "clean_min": 1.0,
+      "clean_max": 50000.0
+    }
+  },
+  "pool_counts": {
+    "total_records": 1547659,
+    "originated_loans": 933105,
+    "purchased_loans": 165278,
+    "decision_pool_1_2_3": 1126395,
+    "application_pool_1_to_5": 1380989,
+    "denied_applications": 156995
+  }
+}
