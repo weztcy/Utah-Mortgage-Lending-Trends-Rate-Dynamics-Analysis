@@ -43,7 +43,7 @@ The primary data originates from five annual Utah HMDA Loan/Application Register
 | `cleaning_transformation_summary.json` | Stage 04–05 Pipeline Summary | 2018–2022 | — | — | JSON |
 | `eda_and_analysis_results.json` | Stage 06–07 Analytical Summary | 2018–2022 | — | — | JSON |
 
-> Note: Raw CSVs and the 88.48 MB Parquet file are listed in `.gitignore` to comply with GitHub file size limits and can be regenerated locally from source extracts using the Python scripts in `script/`.
+> Note: Raw CSVs and the 88.48 MB Parquet file are listed in `.gitignore` to comply with GitHub file size limits and can be regenerated locally from source extracts using the Python scripts in `scripts/`.
 
 ## Tech Stack
 
@@ -76,7 +76,7 @@ The project follows the standardized 10-stage Data Analytics lifecycle, with eac
 
 ## Data Cleaning
 
-Systematic data profiling in [01_profile_hmda.py](script/01_profile_hmda.py) revealed that while core categorical fields were 100% populated, numerical pricing and ratio columns contained `"NA"`/`"Exempt"` strings and severe decimal-entry outliers (`interest_rate` up to `20,625.0%`, `loan_to_value_ratio` up to `39,000,000%`, and a `\$23.80B` single-family loan typo). Conservative range gating in [02_clean_and_transform.py](script/02_clean_and_transform.py) sanitized distorted values to `NaN` while retaining valid transaction rows for volume and underwriting denominator integrity.
+Systematic data profiling in [01_profile_hmda.py](scripts/01_profile_hmda.py) revealed that while core categorical fields were 100% populated, numerical pricing and ratio columns contained `"NA"`/`"Exempt"` strings and severe decimal-entry outliers (`interest_rate` up to `20,625.0%`, `loan_to_value_ratio` up to `39,000,000%`, and a `\$23.80B` single-family loan typo). Conservative range gating in [02_clean_and_transform.py](scripts/02_clean_and_transform.py) sanitized distorted values to `NaN` while retaining valid transaction rows for volume and underwriting denominator integrity.
 
 | Variable | Issue / Cleaning Rule | Records Affected | Action Taken | Before Mean → After Mean |
 | --- | --- | ---: | --- | --- |
@@ -96,7 +96,7 @@ Systematic data profiling in [01_profile_hmda.py](script/01_profile_hmda.py) rev
 
 ## Data Transformation & Preparation
 
-To ensure metric consistency across five reporting years, [02_clean_and_transform.py](script/02_clean_and_transform.py) vertically integrates all five annual tables, scales income from thousands of USD to full USD (`income_usd = income_clean_k * 1000`), decodes HMDA regulatory codes into human-readable labels, and engineers underwriting pool flags and affordability ratios.
+To ensure metric consistency across five reporting years, [02_clean_and_transform.py](scripts/02_clean_and_transform.py) vertically integrates all five annual tables, scales income from thousands of USD to full USD (`income_usd = income_clean_k * 1000`), decodes HMDA regulatory codes into human-readable labels, and engineers underwriting pool flags and affordability ratios.
 
 | Feature / Transformation | Formula / Business Logic | Output Type | Analytical Purpose |
 | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ To ensure metric consistency across five reporting years, [02_clean_and_transfor
 
 ## Statistical Analysis
 
-Because monetary and interest rate distributions exhibit pronounced skewness (`loan_amount_usd` skewness `72.47`; `property_value_usd` skewness `113.29`) and multi-modal shifts across rate regimes, [03_eda_and_analysis.py](script/03_eda_and_analysis.py) applies robust central tendency (`median`, `IQR`) alongside four formal non-parametric and categorical statistical tests in SciPy.
+Because monetary and interest rate distributions exhibit pronounced skewness (`loan_amount_usd` skewness `72.47`; `property_value_usd` skewness `113.29`) and multi-modal shifts across rate regimes, [03_eda_and_analysis.py](scripts/03_eda_and_analysis.py) applies robust central tendency (`median`, `IQR`) alongside four formal non-parametric and categorical statistical tests in SciPy.
 
 | Statistical Test | Hypothesis Evaluated | Test Statistic | p-value | Analytical Conclusion |
 | --- | --- | --- | ---: | --- |
@@ -125,7 +125,7 @@ Because monetary and interest rate distributions exhibit pronounced skewness (`l
 | **Spearman Rank Corr.** | `discount_points_usd` vs. `interest_rate_clean` (`2022` Conv. 1st-Lien Purchase, `n=19,763`) | `ρ = +0.0913` | `7.06e-38` | Weak positive annual correlation reflects intra-year rate escalation forcing points purchases |
 
 ```python
-# Verified statistical hypothesis tests from script/03_eda_and_analysis.py
+# Verified statistical hypothesis tests from scripts/03_eda_and_analysis.py
 yr_rate_groups = [
     orig.loc[(orig["activity_year"] == yr) & orig["interest_rate_clean"].notna(), "interest_rate_clean"].values
     for yr in range(2018, 2023)
@@ -164,7 +164,7 @@ Key standardized and engineered analytical fields stored in `utah_hmda_cleaned_t
 
 ## Data Pipeline & ETL
 
-The analytical architecture separates batch preprocessing (`script/`) from interactive aggregation (`dashboard/python/backend/main.py`) and browser rendering (`dashboard/python/frontend/`). Raw annual CSVs remain immutable while intermediate outputs flow deterministically into Parquet and JSON artifacts consumed by both the executive dashboard and presentation deliverables.
+The analytical architecture separates batch preprocessing (`scripts/`) from interactive aggregation (`dashboard/python/backend/main.py`) and browser rendering (`dashboard/python/frontend/`). Raw annual CSVs remain immutable while intermediate outputs flow deterministically into Parquet and JSON artifacts consumed by both the executive dashboard and presentation deliverables.
 
 ```mermaid
 flowchart LR
@@ -348,13 +348,13 @@ To reproduce the analytical pipeline and launch the interactive FastAPI + Next.j
    python -m venv .venv
    # Windows PowerShell: .venv\Scripts\Activate.ps1
    # macOS/Linux: source .venv/bin/activate
-   pip install -r script/requirements.txt
+   pip install -r scripts/requirements.txt
    ```
 2. **Run the profiling, cleaning/transformation, and statistical analysis scripts** sequentially:
    ```bash
-   python script/01_profile_hmda.py
-   python script/02_clean_and_transform.py
-   python script/03_eda_and_analysis.py
+   python scripts/01_profile_hmda.py
+   python scripts/02_clean_and_transform.py
+   python scripts/03_eda_and_analysis.py
    ```
 3. **Start the FastAPI backend server** (loads `dataset/utah_hmda_cleaned_transformed_2018_2022.parquet` on startup):
    ```bash
